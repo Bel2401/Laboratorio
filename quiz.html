@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz: Tecnología en pandemia</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Quiz: Tecnología en tiempos de pandemia</h1>
+
+    <!-- Pantalla inicial -->
+    <div id="start-screen">
+      <p>Ingresa tu nombre para jugar:</p>
+      <input type="text" id="player-name" placeholder="Tu nombre">
+      <button onclick="iniciarJuego()">Comenzar</button>
+    </div>
+
+    <!-- Preguntas -->
+    <div id="quiz" class="hidden"></div>
+
+    <!-- Controles de navegación (ANTES faltaban) -->
+    <div id="controls" class="hidden">
+      <button id="back-btn" onclick="irAtras()">Atrás</button>
+      <button id="next-btn" onclick="validarRespuesta()">Responder</button>
+    </div>
+
+    <!-- Resultados -->
+    <div id="score" class="hidden"></div>
+  </div>
+
+  <!-- Asegurate que el archivo se llame EXACTAMENTE "script.js" -->
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+

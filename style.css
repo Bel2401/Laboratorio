@@ -1,0 +1,119 @@
+
+/* Necesario para ocultar/mostrar vistas */
+.hidden { display: none !important; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Botones navegación */
+#controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.quiz-container {
+  width: 100%;
+  max-width: 700px;
+  background: #fff;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+h1 { font-size: 24px; margin-bottom: 15px; color: #2c3e50; }
+h2 { margin: 15px 0; font-size: 20px; }
+
+button {
+  margin: 12px 5px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #4a90e2;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+button:hover { background: #357ABD; transform: scale(1.05); }
+button:disabled { background: #ccc; cursor: not-allowed; }
+
+input[type="text"] {
+  padding: 12px;
+  width: 80%;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 16px;
+}
+
+#quiz div {
+  margin: 10px auto;
+  display: flex;
+  justify-content: center;
+}
+#quiz label {
+  display: block;
+  background: #ecf0f1;
+  padding: 12px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  width: 90%;
+  max-width: 500px;
+}
+#quiz label:hover { background: #d6eaf8; transform: scale(1.03); }
+#quiz input[type="checkbox"] { display: none; }
+#quiz input[type="checkbox"]:checked + span { font-weight: bold; color: #2c3e50; }
+
+#score { margin-top: 20px; }
+#score h2 { font-size: 22px; }
+#score .emoji { font-size: 50px; margin-top: 15px; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+  .quiz-container { padding: 20px 15px; }
+  h1 { font-size: 20px; }
+  button { font-size: 14px; padding: 10px 16px; }
+}
+
+.resumen-item {
+  text-align: left;
+  margin: 15px auto;
+  padding: 10px;
+  max-width: 600px;
+  background: #f9f9f9;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.resumen-item p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.correcta {
+  color: green;
+  font-weight: bold;
+}
+
+.incorrecta {
+  color: red;
+  font-weight: bold;
+}
